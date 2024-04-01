@@ -3,8 +3,9 @@
 https://20_games_challenge.gitlab.io/games/breakout/
 
 Andre eksempel (er også på sida^^):
-https://www.crazygames.com/game/atari-breakout
-https://store.steampowered.com/app/1714190/Breakout_Recharged/
+
+- https://www.crazygames.com/game/atari-breakout
+- https://store.steampowered.com/app/1714190/Breakout_Recharged/
 
 Kan gjerne bruke 3D eller 2D (alt må vere på samme akse i 3D X/Y/Z alt etter kor ein plasserer kamera).
 
@@ -35,3 +36,6 @@ Kan gjerne bruke 3D eller 2D (alt må vere på samme akse i 3D X/Y/Z alt etter k
   * Midten: ~90 grader rett opp (0 grader til høgre)
   * Venstresida: spretter mot venstre og lengre mot venstre = mot 180 graders vinkel
   * Høgresida: spretter mot høgre og lengre mot høgre = mot 0 graders vinkel
+* Fysikk:
+  * Godot - https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html
+  * three.js - https://threejs-journey.com/lessons/physics#libraries
