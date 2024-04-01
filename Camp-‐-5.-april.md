@@ -27,7 +27,8 @@ Stretch goal:
 Andre mål:
 * Powerups (fleire baller, større "paddle" etc.)
 * Sound effects (ball treffer paddle / blokker) og musikk
-* Meir fancy lys
+* Fancy lyseffekter
+* Teksturer / normal maps / specular maps etc. på blokker / ball / paddle
 
 Andre tips:
 * Vinkel på sprett på ballen når den treff paddle (vil nok variere frå "kopi til kopi" og spel til spel)
