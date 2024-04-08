@@ -27,12 +27,16 @@
 
 ## Modeller
 * https://sketchfab.com/
+* https://kenney.nl/assets
+  * Masse gratis 2D og 3D assets (CC0 lisens)
 
 ## Andre
 * Oversikt over sider med assets (teksturer, modeller, etc.) - https://gamedevnexus.com/resources/assets/
 * Epic Games Store har gratis assets kvar månad for Unreal Engine, men ein del av assets der er i åpne format som også vil fungere med Godot/three.js
 * Humble Bundle har ofte bundles med diverse assets
 * Blender - https://www.blender.org/
+* https://kenney.nl/starter-kits
+  * Litt diverse starter-kode for ulike prosjekt i Godot
 
 ## Git LFS
 For modeller / større assets og andre "binærfiler" er det anbefalt å bruke Git LFS (maksstørrelse på 2GB per fil på GitHub (?), Azure DevOps kan ha større).
