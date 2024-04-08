@@ -39,3 +39,8 @@ Kan gjerne bruke 3D eller 2D (alt må vere på samme akse i 3D X/Y/Z alt etter k
 * Fysikk:
   * Godot - https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html
   * three.js - https://threejs-journey.com/lessons/physics#libraries
+
+# Spel frå campen
+
+- Kristian: https://kristian.hiim.no/breakout/ (Web / Kode)
+- Stian: https://github.com/StianGronas/miles-faggruppe-grafikkspel-2024-stian/tree/main/Godot/breakout-milescamp2024 (exe / Kode)
