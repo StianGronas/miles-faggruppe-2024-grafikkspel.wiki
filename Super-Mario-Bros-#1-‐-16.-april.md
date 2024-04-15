@@ -37,9 +37,12 @@ Du kan spele spelet på:
   * At the end of the level should be a castle and a flagpole. Touching the flagpole will end the level.
   * [Kart over world 1-1](https://nesmaps.com/maps/SuperMarioBrothers/SuperMarioBrosMap1-1.png)
   * **Godot:**
-    * StaticBody for alt i levelen
+    * 3D - GridMap: https://docs.godotengine.org/en/stable/tutorials/3d/using_gridmaps.html
+    * 2D - TileMap: https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html
+    * Evt. StaticBody for alt
   * **Three.js:**
     * Bruke objekt som Raycaster vil "treffe" (trur den kan treffe alt i scenen?)
+    * Noko fysikkbibliotek?
   * **Assets:**
     * 3D platformer kit: https://kenney.nl/assets/platformer-kit
     * 2D platformer kit (er fleire): https://kenney.nl/assets/pixel-platformer
