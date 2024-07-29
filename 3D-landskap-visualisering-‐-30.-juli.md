@@ -1,7 +1,7 @@
-TODO
 
-https://www.youtube.com/watch?v=AYU0vw6IyUY
-https://github.com/kristoffer-dyrkorn/landscapes
+Inspirasjon:
+- https://www.youtube.com/watch?v=AYU0vw6IyUY
+- https://github.com/kristoffer-dyrkorn/landscapes
 
 bygningsdata etc:
 - https://www.openstreetmap.org/
@@ -13,9 +13,6 @@ høgdedata etc:
 - https://www.kartverket.no/api-og-data/terrengdata
 - https://hoydedata.no/LaserInnsyn2/
 
-verktøy:
-- https://www.qgis.org/en/site/
-
 powerpoint (TODO):
 - https://docs.google.com/presentation/d/1KPwbmzWjm0LkSyMGOVLHgzx2gnukiTufn0lu8J1BVDA/edit?usp=sharing
 
@@ -25,8 +22,10 @@ powerpoint (TODO):
    1. Windows Binary (velg `gdal-3.9.1-1930-x64-core.msi`) https://www.gisinternals.com/query.html?content=filelist&file=release-1930-x64-gdal-3-9-1-mapserver-8-2-0.zip
 3. Installer [QGIS](https://qgis.org/download/) (eller anna program som kan opne GeoTIFF)
    1. Kun for å sjå koordinatane frå området ein vil ha ut
-4. Installer [MeshLab](https://www.meshlab.net/)
-   1. For å opne .OBJ filer
+4. Installer [MeshLab](https://www.meshlab.net/) eller noko liknande (Windows har innebygd 3D viewer)
+   1. For å opne .OBJ/.GLB filer
+5. Opprette Community konto her: https://onegeo.co/maps/signup/community/
+   1. For å laste ned bygningar (og evt. anna data)
 
 ## 1: Hente datasett
 1. https://hoydedata.no/LaserInnsyn2/
