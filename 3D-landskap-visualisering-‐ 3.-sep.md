@@ -53,7 +53,6 @@ Dette gir deg best oppløysing i det området du vil ha.
 [[/images/datasett_2.png]]
 
 6. Velg desse vala:
- - Område (velg etter behov men f. eks. kartutsnitt / rektangel / koordinater)
  - Produkt: DTM
  - Oppløsning: 1m (evt. 10m / 50m)
  - Koordinatsystem: UTM 33
@@ -65,9 +64,9 @@ Dette gir deg best oppløysing i det området du vil ha.
 
 [[/images/datasett_3.png]]
 
-1. Klargjør eksport
-2. Skriv inn epost og eksporter
-3. Du får epost etter ei stund med lenke (det står estimert tid i epost, men tar vanlegvis kun nokon minutt for eit mindre område - sjekk søppelpost)
+7. Klargjør eksport
+8. Skriv inn epost og eksporter
+9. Du får epost etter ei stund med lenke (det står estimert tid i epost, men tar vanlegvis kun nokon minutt for eit mindre område - sjekk søppelpost)
 
 ### 1.2 God-best oppløysing (stor download)
 
@@ -118,8 +117,12 @@ Enkel download men lågare oppløysing og dette er data frå 2013 mens alternati
 3. Zoom til level 15
 4. Finn tile som er øverst til venstre i området du vil ha info om og skriv ned Google-verdiane (b_x1, b_y1).
 
+[[/images/bygninger_1.png]]
+
 5. Finn tile som er nedst til høgre og skriv ned Google-verdiane (b_x2, b_y2). Eks. `b_x1: 16952, b_y1: 9606 | b_x2: 16957, b_y2: 9610` på Sand.
    1. NB! Ikkje velg for stort område. Prøv ca. 5x5 (og evt. utvid ved behov)
+
+[[/images/bygninger_2.png]]
 
 ## 4: Finne koordinater i QGIS
 Om du allereie har koordinatane dine frå 1.1 og satelittfoto er i samme område kan du hoppe over dette.
@@ -134,7 +137,7 @@ Om du allereie har koordinatane dine frå 1.1 og satelittfoto er i samme område
 
 [[/images/qgis_2.png]]
 
-3. Du kan også opne opp terreng-fila og sjå om dei overlapper
+3. Du kan også opne opp satelittfoto og sjå om dei overlapper
 
 [[/images/qgis_3.png]]
 
@@ -148,7 +151,8 @@ Om du allereie har koordinatane dine frå 1.1 og satelittfoto er i samme område
 ## 5: Kjør script
 1. Last ned **Landscapes** mappa frå repoet: https://github.com/StianGronas/miles-faggruppe-2024-grafikkspel/tree/main/Landscapes
 2. Kjør powershell-scriptet `process.ps1`
-   1. Det burde fungere for Linux/Mac men du må kanskje redigere litt manuelt i den (fikse paths)
+   1. Kjør fila frå mappa den ligg i
+   2. Det burde fungere for Linux/Mac men du må kanskje redigere litt manuelt i den (fikse paths)
 3. Følg instrukser og svar "y" på bygninger/glb spørsmål
 
 ## 6: Manuell prosess
