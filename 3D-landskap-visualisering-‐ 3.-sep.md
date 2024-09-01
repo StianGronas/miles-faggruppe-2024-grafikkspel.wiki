@@ -120,7 +120,8 @@ Enkel download men lågare oppløysing og dette er data frå 2013 mens alternati
 [[/images/bygninger_1.png]]
 
 5. Finn tile som er nedst til høgre og skriv ned Google-verdiane (b_x2, b_y2). Eks. `b_x1: 16952, b_y1: 9606 | b_x2: 16957, b_y2: 9610` på Sand.
-   1. NB! Ikkje velg for stort område. Prøv ca. 5x5 (og evt. utvid ved behov)
+   1. NB! Ikkje velg for stort område. Prøv ca. 5x5 til 10x10 (og evt. utvid ved behov)
+   2. Tar det for lang tid å laste ned kan du prøve å redusere `await sleep(500);` i `osm_to_obj.mjs` fila.
 
 [[/images/bygninger_2.png]]
 
@@ -187,6 +188,7 @@ Om script ikkje fungerer / du vil kun gjere deler av stega
    1. **x3 = x1**
    2. **y3 = y2**
 4.  Kjør `node osm_to_obj.mjs x3 y3 heightmap.obj buildings/ buildings.obj`
+    1.  Du kan redigere `await sleep(500)` om det tar for lang tid (til eks. 100-200ms?)
 
 ### 5.4: Pakke til GLB
 1. `npx gltfpack -noq -i landscape.obj -o landscape.glb`
@@ -203,7 +205,35 @@ Om script ikkje fungerer / du vil kun gjere deler av stega
 Sjekk ut [index.js](https://github.com/StianGronas/miles-faggruppe-2024-grafikkspel/blob/main/Landscapes/app/index.js) under app-mappa.
 
 
-Mine:
+## 8: Ekstra
+
+### Vegar
+
+Sjå f. eks. [osm2streets](https://a-b-street.github.io/osm2streets/#1/0/0) der ein kan laste ned geojson (som ein må konvertere til polygon).
+
+"3D kits":
+- https://kenney.nl/assets/city-kit-roads
+- https://kenney.nl/assets/3d-road-tiles
+- https://kenney.nl/assets/racing-kit
+  - CC0
+- https://sketchfab.com/3d-models/roadsbridges-tileset-pack-558f2ea2ae7b4861b18eea228085674b
+  - CC BY-SA 4.0
+
+### Tre
+
+3D modeller/billboards:
+- https://sketchfab.com/3d-models/billboard-tree-pack-5636201ec3a241efbb33a67670a67340
+- https://sketchfab.com/3d-models/trees-and-bush-pack-lowpoly-f2a25ee70df440c9ab03d57aba2dc3f2
+- https://sketchfab.com/3d-models/lodbillboard-summer-trees-pack-d88d67f701c1438cbf5098ff27d4e1f2
+
+Kan f. eks. gå igjennom teksturen og sjekke fargeverdi på eit lite område (eks. 10x10 px) og sjå om gjennomsnittet er "korrekt" farge og plassere ut eit tre der.
+
+### Tekstur på bygninger
+???
+
+---
+
+Mine koordinater:
 øverst til venstre
 x1 1700
 y1 6630000
