@@ -245,3 +245,25 @@ y2 6620000
 nedst til venstre
 x3 1700
 y3 6620000
+
+
+# Koordinater andre byar (10k^2):
+Brukte DTM10 settet over heile Noreg.
+
+## Haugesund (ikkje sentrum men meir aust så raglamyr++)
+x1: -50250
+y1: 6630000
+
+x2: -40250
+y2: 6620000
+
+## Oslo (kutter av ein del av sentrum)
+x1: 259000
+y1: 6659750
+
+x2: 269000
+y2: 6649750
+
+## Stavanger - TODO
+
+## Rennesøy? - TODO
