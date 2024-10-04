@@ -7,6 +7,7 @@
 ### Tutorials
 * Getting started sidene til three.js
 * https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
+(finn du gode tutorials gjerne legg til i Slack så kan eg leggje til!)
 
 ## Godot
 ### Download / setup
@@ -16,6 +17,8 @@
   * Kan endre editor til VSCode / VS2022 / Rider i settings: `Editor Settings → General → Dotnet → Editor → External Editor`
 
 ### Tutorials
+* Brackeys Godot "intro" - https://www.youtube.com/watch?v=LOhfqjmasi0
+* Brackeys Godot GDScript "intro" - https://www.youtube.com/watch?v=e1zJS31tr88
 * Godot learn sidene
 * https://docs.godotengine.org/en/stable/getting_started/introduction/index.html
 * https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html
@@ -34,6 +37,7 @@
 * Oversikt over sider med assets (teksturer, modeller, etc.) - https://gamedevnexus.com/resources/assets/
 * Epic Games Store har gratis assets kvar månad for Unreal Engine, men ein del av assets der er i åpne format som også vil fungere med Godot/three.js
 * Humble Bundle har ofte bundles med diverse assets
+* Sketchfab - https://sketchfab.com/ - masse 3D modeller (både gratis og ting ein kan kjøpe - sjekk lisens!)
 * Blender - https://www.blender.org/
 * https://kenney.nl/starter-kits
   * Litt diverse starter-kode for ulike prosjekt i Godot
